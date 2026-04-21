@@ -9,12 +9,12 @@ import './Landing.css'
 const ALMATY_IMG = 'https://kazpravda.kz/media/news/2024/03/04/%D0%B0%D0%BB%D0%BC%D0%B0%D1%82%D1%8B.jpg'
 
 const TEAM = [
-  { name: 'Дулатұлы Нұрасыл', role: 'AI Engineer', initials: 'ДН', photo: '/team/nurasyl.jpg' },
-  { name: 'Сердар Дүндар', role: 'Frontend-әзірлеуші', initials: 'СД', photo: '/team/serdar.jpg' },
-  { name: 'Маралбекұлы Ерсайын', role: 'Data Analyst', initials: 'МЕ', photo: '/team/ersaiyn.jpg' },
-  { name: 'Шади Ырысбек', role: 'UI/UX дизайнер', initials: 'ШЫ', photo: '/team/shadi.jpg' },
-  { name: 'Альжанов Аділжан', role: 'DevOps инженер', initials: 'АА', photo: null },
-  { name: 'Едіге', role: 'Frontend-әзірлеуші', initials: 'Е', photo: null },
+  { name: 'Дулатұлы Нұрасыл', role: 'AI Engineer' },
+  { name: 'Сердар Дундар', role: 'Frontend-әзірлеуші' },
+  { name: 'Маралбекұлы Ерсайын', role: 'Data Analyst' },
+  { name: 'Шади Ырысбек', role: 'UI/UX дизайнер' },
+  { name: 'Альжанов Аділжан', role: 'DevOps инженер' },
+  { name: 'Айтказин Едіге', role: 'Frontend-әзірлеуші' },
 ]
 
 const FAQ_DATA = [
@@ -185,11 +185,6 @@ export default function Landing() {
           <div className="team-grid">
             {TEAM.map((m, i) => (
               <div className="team-card" key={i}>
-                {m.photo ? (
-                  <img className="team-photo" src={m.photo} alt={m.name} />
-                ) : (
-                  <div className="team-avatar">{m.initials}</div>
-                )}
                 <h4>{t(m.name)}</h4>
                 <span className="team-role">{t(m.role)}</span>
               </div>
